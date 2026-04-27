@@ -1,0 +1,1 @@
+export { HeroCopySection } from "./HeroCopySection";

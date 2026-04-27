@@ -1,0 +1,1 @@
+export { BrandTrustMetricsSection } from "./BrandTrustMetricsSection";
